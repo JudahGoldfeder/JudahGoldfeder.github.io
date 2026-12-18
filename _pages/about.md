@@ -8,11 +8,13 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! My name is Judah Goldfeder, and I am a Phd student in the [Creative Machines Lab](https://www.creativemachineslab.com/) at [Columbia University](https://www.columbia.edu/), where I am fortunate to be advised by [Hod Lipson](https://www.hodlipson.com/), and to be a part of the [AI Institute in Dynamic Systems](https://dynamicsai.org/), generously funded by the [NSF](https://www.nsf.gov/). I am also a Student Researcher at [Google AI](https://research.google/people/judahgoldfeder/), and a Research Consultant for [Dicta](https://dicta.org.il/).
+Welcome! My name is Judah Goldfeder, and I am a Postdoctoral Researcher at [NYU Courant](https://cims.nyu.edu/), where I am fortunate to be advised by [Yann LeCun](http://yann.lecun.com/). Before that, I completed my PhD in the [Creative Machines Lab](https://www.creativemachineslab.com/) at [Columbia University](https://www.columbia.edu/), advised by [Hod Lipson](https://www.hodlipson.com/), where I was also a research fellow of the [AI Institute in Dynamic Systems](https://dynamicsai.org/), generously funded by the [NSF](https://www.nsf.gov/), and a Student Researcher at [Google Research](https://research.google/search/?query=judah+goldfeder&).
+
+Previously, I interned twice at [Facebook AI Research](https://ai.facebook.com/), at [Google Research](https://ai.google/), at [Twitter](https://twitter.com/), at [Bar Ilan](https://www.biu.ac.il/en) and at [Learn Ventures](https://learn.ventures/), where I worked on a variety of AI and ML problems ranging from protein folding and computational biology, to reinforcement learning and graph neural networks. I have also done consulting for [Open Masorah](https://www.openmasorah.com/team/), [Dicta](https://dicta.org.il/), and several other non profits.
 
 Research Interests
 ======
-I am interested in most aspects of Artificial Intelligence, but some of the topics that interest me most are Reinforcement Learning, Algorithmic Game Theory, Multi-agent AI, Unsupervised Representation Learning, Multi-Task Learning and Geometric Learning. While we are quite far away from any form of AGI, I think these topics are all leading in that direction, which is part of why I find them so exciting.
+I have broad interest in how to create and leverage Artificial Intelligence, but some of the topics that interest me most are self supervised learning, world models, robotics, machine learning theory, scientific machine learning, LLM sampling, and inverse problems.
 
 My work has mostly focused on the following areas:
 1. Deep Learning and Neural Network Theory
@@ -23,9 +25,3 @@ My work has mostly focused on the following areas:
 6. Robotics
 7. Network Science
 8. NLP for Low Resource Languages
-
-Experience
-======
-Previously, I was a Machine Learning Intern at [Facebook AI Research](https://ai.facebook.com/), where I worked on applying [Transformers](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) to [Graph Neural Networks](https://en.wikipedia.org/wiki/Graph_neural_network) at scale. I was also a Machine Learning intern at [Twitter](https://twitter.com/), where I worked on improving production ads models. Before that, I was a Machine Learning intern at [Google AI](https://ai.google/), where I worked on applying [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning) to improve [HVAC](https://en.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning) systems. I also interned at [Learn Ventures](https://learn.ventures/), an innovative education startup, where I worked on [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning) as well as [protein folding](https://en.wikipedia.org/wiki/Protein_structure_prediction). I also was a research intern at [Bar Ilan University](https://www.biu.ac.il/en), where I worked with [Hillel Kugler](https://www.eng.biu.ac.il/hillelk/) on using formal verification to predict gene interaction in cells.
-
-
