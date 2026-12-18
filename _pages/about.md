@@ -15,13 +15,3 @@ Previously, I interned twice at [Facebook AI Research](https://ai.facebook.com/)
 Research Interests
 ======
 I have broad interest in how to create and leverage Artificial Intelligence, but some of the topics that interest me most are self supervised learning, world models, robotics, machine learning theory, scientific machine learning, LLM sampling, and inverse problems.
-
-My work has mostly focused on the following areas:
-1. Deep Learning and Neural Network Theory
-2. Computer Vision
-3. Reinforcement Learning
-4. AI for Scientific Discovery
-5. AI for Sustainability
-6. Robotics
-7. Network Science
-8. NLP for Low Resource Languages
