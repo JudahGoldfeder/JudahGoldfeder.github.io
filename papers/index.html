@@ -1,75 +1,66 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Judah Goldfeder: Annotated Index of Papers</title>
-<meta name="description" content="Annotated index of 49 research papers by Judah Goldfeder, organized by topic.">
+---
+layout: archive
+title: "Papers"
+permalink: /papers/
+author_profile: true
+excerpt: "Annotated index of 49 research papers by Judah Goldfeder, organized by topic."
+---
+{% raw %}
 <style>
-:root { --ink:#1d2329; --muted:#5f6b76; --line:#e3e7eb; --accent:#1f4e78; --bg:#fafbfc; }
-* { box-sizing: border-box; }
-body { margin:0; font:16px/1.55 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
-.wrap { max-width:1040px; margin:0 auto; padding:24px 20px 64px; }
-p.home { margin:0 0 18px; font-size:.9rem; }
-p.home a { color:var(--muted); text-decoration:none; }
-p.home a:hover { color:var(--accent); }
-header h1 { font-size:2rem; margin:0 0 8px; }
-header p { color:var(--muted); margin:0 0 20px; max-width:760px; }
-header p.bib { margin:-6px 0 22px; display:flex; flex-wrap:wrap; gap:8px; }
-header p.bib a { display:inline-block; font-size:.88rem; font-weight:600; color:#fff; background:var(--accent); border:1px solid var(--accent); border-radius:6px; padding:6px 14px; text-decoration:none; }
-header p.bib a.alt { color:var(--accent); background:#fff; }
-header p.bib a:hover { filter:brightness(1.15); }
-nav.toc { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 36px; }
-nav.toc a { text-decoration:none; color:var(--accent); background:#fff; border:1px solid var(--line); border-radius:999px; padding:5px 12px; font-size:.9rem; }
-nav.toc a:hover { border-color:var(--accent); }
-nav.toc span { color:var(--muted); }
-section { margin-top:44px; }
-section h2 { font-size:1.45rem; margin:0 0 6px; padding-top:8px; border-top:3px solid var(--accent); }
-section > p.desc { color:var(--muted); margin:0 0 18px; }
-article { display:flex; gap:20px; align-items:flex-start; background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px; margin:0 0 12px; }
-article .fig { flex:0 0 200px; }
-article .fig img { width:200px; height:auto; display:block; border-radius:4px; }
-article .fig.empty { min-height:1px; }
-article .txt { flex:1; min-width:0; }
-article h3 { font-size:1.02rem; margin:0 0 2px; line-height:1.35; }
-article h3 a { color:var(--accent); text-decoration:none; }
-article h3 a:hover { text-decoration:underline; }
-article h3 a.doi { display:inline-block; margin-left:8px; padding:0 7px; font-size:.72rem; font-weight:600; line-height:1.6; vertical-align:2px; color:var(--accent); border:1px solid var(--accent); border-radius:999px; }
-article h3 a.doi + a.doi { margin-left:4px; }
-article h3 a.doi:hover { background:var(--accent); color:#fff; text-decoration:none; }
-article .meta { color:var(--muted); font-size:.88rem; }
-article .authors { color:var(--muted); font-size:.84rem; margin-bottom:6px; }
-article .authors b { color:var(--ink); font-weight:600; }
-article .authors .n { white-space:nowrap; }
-article .sum { margin:0; font-size:.95rem; }
-article .video { margin:10px 0 0; }
-article a.vid { display:flex; align-items:center; gap:10px; width:max-content; max-width:100%; text-decoration:none; color:var(--ink); }
-article a.vid .thumb { position:relative; flex:0 0 auto; width:160px; aspect-ratio:16/9; border-radius:6px; overflow:hidden; background:#000; }
-article a.vid .thumb img { width:100%; height:100%; object-fit:cover; display:block; }
-article a.vid .thumb::after { content:""; position:absolute; left:50%; top:50%; width:40px; height:28px; margin:-14px 0 0 -20px; border-radius:8px; background:rgba(220,0,0,.88); }
-article a.vid .thumb::before { content:""; position:absolute; left:50%; top:50%; z-index:1; margin:-7px 0 0 -4px; border-style:solid; border-width:7px 0 7px 12px; border-color:transparent transparent transparent #fff; }
-article a.vid .vlabel { font-size:.85rem; line-height:1.35; color:var(--muted); }
-article a.vid .vlabel b { display:block; color:var(--accent); font-weight:600; }
-article a.vid:hover .vlabel b { text-decoration:underline; }
-article .cite { display:flex; gap:6px; align-items:flex-start; margin:8px 0 0; padding:6px 8px; background:var(--bg); border:1px solid var(--line); border-radius:6px; }
-article .cite-text { flex:1; min-width:0; font-size:.8rem; line-height:1.45; color:#3b4652; user-select:all; overflow-wrap:anywhere; }
-article .cite button { flex:0 0 auto; font:600 .72rem/1.6 inherit; color:var(--accent); background:#fff; border:1px solid var(--accent); border-radius:999px; padding:0 9px; cursor:pointer; }
-article .cite button:hover { background:var(--accent); color:#fff; }
-.top { font-size:.85rem; margin-top:6px; }
-.top a { color:var(--muted); }
-footer { margin-top:56px; color:var(--muted); font-size:.85rem; }
+/* Scoped to the papers index; colors and type follow the site's academicpages theme. */
+.papers-index { --text:#494e52; --gray:#7a8288; --light:#bdc1c4; --lighter:#f2f3f3; --link:#52adc8; --link-hover:#3e8296; color:var(--text); }
+.papers-index p.intro { font-size:.8em; margin:0 0 1em; max-width:46em; }
+.papers-index p.actions { margin:0 0 1.2em; }
+.papers-index p.actions .btn { margin-right:.4em; text-decoration:none; }
+.papers-index a.doi, .papers-index a.vid { text-decoration:none; }
+.papers-index div.toc { display:flex; flex-wrap:wrap; gap:.35em 1.4em; margin:0 0 .5em; padding:.8em 0; border-top:1px solid var(--lighter); border-bottom:1px solid var(--lighter); font-size:.75em; }
+.papers-index div.toc a { color:var(--link); }
+.papers-index div.toc a:hover { color:var(--link-hover); }
+.papers-index div.toc span { color:var(--gray); }
+.papers-index section h2 { font-size:1.25em; margin:2em 0 .3em; padding-bottom:.4em; border-bottom:1px solid var(--lighter); }
+.papers-index section > p.desc { font-size:.75em; color:var(--gray); margin:0 0 .4em; }
+.papers-index article { display:flex; gap:1.2em; align-items:flex-start; padding:1.1em 0; border-bottom:1px solid var(--lighter); }
+.papers-index article .fig { flex:0 0 170px; }
+.papers-index article .fig img { width:170px; height:auto; display:block; border:1px solid var(--lighter); border-radius:4px; }
+.papers-index article .fig.empty { min-height:1px; }
+.papers-index article .txt { flex:1; min-width:0; }
+.papers-index article h3 { font-size:.9em; line-height:1.35; margin:0 0 .25em; }
+.papers-index article h3 > a:first-child { color:var(--link); text-decoration:underline; }
+.papers-index article h3 > a:first-child:hover { color:var(--link-hover); }
+.papers-index article h3 a.doi { display:inline-block; margin-left:.45em; padding:0 .55em; font-size:.62em; font-weight:bold; line-height:1.7; vertical-align:.15em; color:var(--gray); text-decoration:none; border:1px solid var(--light); border-radius:4px; }
+.papers-index article h3 a.doi + a.doi { margin-left:.3em; }
+.papers-index article h3 a.doi:hover { color:#fff; background:var(--gray); border-color:var(--gray); text-decoration:none; }
+.papers-index article .meta { font-size:.7em; color:var(--gray); }
+.papers-index article .authors { font-size:.7em; color:var(--gray); margin-bottom:.4em; }
+.papers-index article .authors b { color:var(--text); }
+.papers-index article .authors .n { white-space:nowrap; }
+.papers-index article .sum { font-size:.8em; line-height:1.55; margin:0; }
+.papers-index article .video { margin:.6em 0 0; }
+.papers-index article a.vid { display:flex; align-items:center; gap:.7em; width:max-content; max-width:100%; text-decoration:none; color:var(--text); }
+.papers-index article a.vid .thumb { position:relative; flex:0 0 auto; width:140px; aspect-ratio:16/9; border-radius:4px; overflow:hidden; background:#000; }
+.papers-index article a.vid .thumb img { width:100%; height:100%; object-fit:cover; display:block; }
+.papers-index article a.vid .thumb::after { content:""; position:absolute; left:50%; top:50%; width:36px; height:25px; margin:-12px 0 0 -18px; border-radius:7px; background:rgba(220,0,0,.88); }
+.papers-index article a.vid .thumb::before { content:""; position:absolute; left:50%; top:50%; z-index:1; margin:-6px 0 0 -3px; border-style:solid; border-width:6px 0 6px 10px; border-color:transparent transparent transparent #fff; }
+.papers-index article a.vid .vlabel { font-size:.7em; line-height:1.35; color:var(--gray); }
+.papers-index article a.vid .vlabel b { display:block; color:var(--link); }
+.papers-index article a.vid:hover .vlabel b { color:var(--link-hover); text-decoration:underline; }
+.papers-index article .cite { display:flex; gap:.4em; align-items:flex-start; margin:.6em 0 0; padding:.45em .6em; background:#f7f8f8; border:1px solid var(--lighter); border-radius:4px; }
+.papers-index article .cite-text { flex:1; min-width:0; font-size:.65em; line-height:1.5; color:var(--gray); user-select:all; overflow-wrap:anywhere; }
+.papers-index article .cite button { flex:0 0 auto; font-family:inherit; font-size:.6em; font-weight:bold; line-height:1.7; color:var(--gray); background:#fff; border:1px solid var(--light); border-radius:4px; padding:0 .6em; cursor:pointer; }
+.papers-index article .cite button:hover { color:#fff; background:var(--gray); border-color:var(--gray); }
+.papers-index p.top { font-size:.7em; margin:.6em 0 0; }
+.papers-index p.top a { color:var(--gray); }
 @media (max-width:640px) {
-  article { flex-direction:column; }
-  article .fig, article .fig img { width:100%; max-width:360px; flex-basis:auto; }
-  article .fig.empty { display:none; }
+  .papers-index article { flex-direction:column; }
+  .papers-index article .fig, .papers-index article .fig img { width:100%; max-width:340px; flex-basis:auto; }
+  .papers-index article .fig.empty { display:none; }
 }
 
 </style>
-</head>
-<body><div class="wrap">
-<p class="home"><a href="/">&larr; judahgoldfeder.com</a></p>
-<header id="top"><h1>Judah Goldfeder: Annotated Index of Papers</h1>
-<p>49 papers, organized into 9 research topics. A few papers span more than one topic and are listed under each of them. Within each topic, papers are listed newest first. Each title links to the paper; the arXiv, DOI and Scholar badges open the preprint, the publisher's page and Google Scholar, and each entry ends with a citation and BibTeX you can copy.</p>
-<p class="bib"><a href="goldfeder.bib" download>Download all 49 citations (BibTeX)</a> <a class="alt" href="https://scholar.google.com/citations?user=WCjAGIgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a></p></header>
-<nav class="toc">
+<div class="papers-index" id="top">
+<p class="intro">49 papers, organized into 9 research topics, newest first within each topic. A few papers span more than one topic and are listed under each of them. Each title links to the paper; the badges open the arXiv preprint, the publisher's page, code and Google Scholar, and each entry ends with a citation and BibTeX you can copy.</p>
+<p class="actions"><a class="btn" href="goldfeder.bib" download>Download all 49 citations (BibTeX)</a> <a class="btn btn--inverse" href="https://scholar.google.com/citations?user=WCjAGIgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a></p>
+<div class="toc">
 <a href="#ssl">Self-Supervised Learning, Augmentation and Representations <span>(8)</span></a>
 <a href="#robotics">Robotics, World Models and Embodied Learning <span>(13)</span></a>
 <a href="#theory">Machine Learning Theory and Efficient Networks <span>(4)</span></a>
@@ -79,7 +70,7 @@ footer { margin-top:56px; color:var(--muted); font-size:.85rem; }
 <a href="#buildings">AI for Buildings and Sustainability <span>(7)</span></a>
 <a href="#perspectives">Perspectives and Community Challenges <span>(3)</span></a>
 <a href="#compbio">Computational Biology and Formal Methods <span>(2)</span></a>
-</nav>
+</div>
 <section id="ssl"><h2>Self-Supervised Learning, Augmentation and Representations</h2><p class="desc">Learning useful representations with little or no labeled data: joint-embedding predictive architectures, generative and evolved augmentation, auxiliary tasks, contrastive learning, and probing what models actually represent.</p>
 <article><div class="fig"><img src="images/grounded.jpg" loading="lazy" alt="Figure from Grounded Imagination Leads to Adaptation"></div><div class="txt"><h3><a href="https://doi.org/10.1162/isal.a.1050" target="_blank" rel="noopener">Grounded Imagination Leads to Adaptation</a> <a class="doi" href="https://doi.org/10.1162/isal.a.1050" title="DOI: 10.1162/isal.a.1050" target="_blank" rel="noopener">DOI</a> <a class="doi" href="https://github.com/Jgoldfeder/artificial_imagination" title="Code" target="_blank" rel="noopener">Code</a> <a class="doi" href="https://scholar.google.com/scholar?hl=en&amp;q=%22Grounded+Imagination+Leads+to+Adaptation%22" title="Find on Google Scholar" target="_blank" rel="noopener">Scholar</a></h3><div class="meta">ALIFE 2026 (Conference on Artificial Life)</div><div class="authors"><b>Judah Goldfeder</b>, Shreyes Kaliyur, Vaibhav Sourirajan, Patrick Minwan Puma, Philippe Martin Wyder, Yuhang Hu, Jiong Lin, Hod Lipson</div><p class="sum">Argues that adaptive imagination needs a generative world model plus a selection process that keeps imagined scenarios grounded, and tests this in few-shot vision with EvoAug, which pairs generative augmentation with evolutionary search. Without selection, generative augmentation hurts performance; with it, the system outperforms classical augmentation across six fine-grained datasets, with the largest gains where data is scarcest.</p><div class="cite"><span class="cite-text">Judah Goldfeder, Shreyes Kaliyur, Vaibhav Sourirajan, Patrick Minwan Puma, Philippe Martin Wyder, Yuhang Hu, Jiong Lin, &amp; Hod Lipson (2026). Grounded Imagination Leads to Adaptation. ALIFE 2026 (Conference on Artificial Life). https://doi.org/10.1162/isal.a.1050</span><button type="button" class="copy" title="Copy citation">Copy</button><button type="button" class="copy bibtex" title="Copy BibTeX" data-bib="@inproceedings{goldfeder2026grounded,
   title = {{Grounded Imagination Leads to Adaptation}},
@@ -571,15 +562,14 @@ footer { margin-top:56px; color:var(--muted); font-size:.85rem; }
   url = {https://doi.org/10.1007/978-3-030-19432-1_6}
 }">BibTeX</button></div></div></article>
 <p class="top"><a href="#top">Back to top</a></p></section>
-<footer>Last updated December 2026.</footer>
 </div>
 <script>
 document.addEventListener('click', function (ev) {
-  var b = ev.target.closest('button.copy'); if (!b) return;
+  var b = ev.target.closest('.papers-index button.copy'); if (!b) return;
   var text = b.dataset.bib || b.parentNode.querySelector('.cite-text').textContent;
   var done = function () { var o = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = o; }, 1200); };
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done);
   else { var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); done(); }
 });
 </script>
-</body></html>
+{% endraw %}
