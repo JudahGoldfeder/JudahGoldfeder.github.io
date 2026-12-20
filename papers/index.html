@@ -9,14 +9,16 @@ excerpt: "Annotated index of 49 research papers by Judah Goldfeder, organized by
 <style>
 /* Scoped to the papers index; colors and type follow the site's academicpages theme. */
 .papers-index { --text:#494e52; --gray:#7a8288; --light:#bdc1c4; --lighter:#f2f3f3; --link:#52adc8; --link-hover:#3e8296; color:var(--text); }
-.papers-index p.intro { font-size:.8em; margin:0 0 1em; max-width:46em; }
 .papers-index p.actions { margin:0 0 1.2em; }
 .papers-index p.actions .btn { margin-right:.4em; text-decoration:none; }
 .papers-index a.doi, .papers-index a.vid { text-decoration:none; }
-.papers-index div.toc { display:flex; flex-wrap:wrap; gap:.35em 1.4em; margin:0 0 .5em; padding:.8em 0; border-top:1px solid var(--lighter); border-bottom:1px solid var(--lighter); font-size:.75em; }
-.papers-index div.toc a { color:var(--link); }
-.papers-index div.toc a:hover { color:var(--link-hover); }
-.papers-index div.toc span { color:var(--gray); }
+.papers-index div.topic-grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:.7em; margin:0 0 1.5em; font-size:.75em; }
+.papers-index div.topic-grid a.topic { display:flex; flex-direction:column; justify-content:space-between; gap:.6em; min-height:5.4em; padding:.85em 1em; color:var(--text); font-weight:bold; line-height:1.3; text-decoration:none; text-transform:none; letter-spacing:normal; background:#f7f8f8; border:1px solid var(--lighter); border-left:3px solid var(--link); border-radius:4px; transition:background .15s, border-color .15s, box-shadow .15s; }
+.papers-index div.topic-grid a.topic:hover { background:#fff; border-color:var(--link); box-shadow:0 2px 10px rgba(0,0,0,.07); text-decoration:none; }
+.papers-index div.topic-grid a.topic .count { font-weight:normal; font-size:.92em; color:var(--gray); }
+.papers-index div.topic-grid a.topic:hover .count { color:var(--link-hover); }
+@media (max-width:900px) { .papers-index div.topic-grid { grid-template-columns:repeat(2, minmax(0, 1fr)); } }
+@media (max-width:520px) { .papers-index div.topic-grid { grid-template-columns:1fr; } .papers-index div.topic-grid a.topic { min-height:0; } }
 .papers-index section h2 { font-size:1.25em; margin:2em 0 .3em; padding-bottom:.4em; border-bottom:1px solid var(--lighter); }
 .papers-index section > p.desc { font-size:.75em; color:var(--gray); margin:0 0 .4em; }
 .papers-index article { display:flex; gap:1.2em; align-items:flex-start; padding:1.1em 0; border-bottom:1px solid var(--lighter); }
@@ -58,18 +60,18 @@ excerpt: "Annotated index of 49 research papers by Judah Goldfeder, organized by
 
 </style>
 <div class="papers-index" id="top">
-<p class="intro">49 papers, organized into 9 research topics, newest first within each topic. A few papers span more than one topic and are listed under each of them. Each title links to the paper; the badges open the arXiv preprint, the publisher's page, code and Google Scholar, and each entry ends with a citation and BibTeX you can copy.</p>
-<p class="actions"><a class="btn" href="goldfeder.bib" download>Download all 49 citations (BibTeX)</a> <a class="btn btn--inverse" href="https://scholar.google.com/citations?user=WCjAGIgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a></p>
-<div class="toc">
-<a href="#ssl">Self-Supervised Learning, Augmentation and Representations <span>(8)</span></a>
-<a href="#robotics">Robotics, World Models and Embodied Learning <span>(13)</span></a>
-<a href="#theory">Machine Learning Theory and Efficient Networks <span>(4)</span></a>
-<a href="#inverse">Inverse Problems and Scientific Discovery <span>(4)</span></a>
-<a href="#sciml">Scientific Machine Learning and the Common Task Framework <span>(4)</span></a>
-<a href="#llm">Language Models: Sampling, Agents and Oversight <span>(7)</span></a>
-<a href="#buildings">AI for Buildings and Sustainability <span>(7)</span></a>
-<a href="#perspectives">Perspectives and Community Challenges <span>(3)</span></a>
-<a href="#compbio">Computational Biology and Formal Methods <span>(2)</span></a>
+
+<p class="actions"><a class="btn btn--inverse" href="https://scholar.google.com/citations?user=WCjAGIgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a></p>
+<div class="topic-grid">
+<a class="topic" href="#ssl"><span class="name">Self-Supervised Learning, Augmentation and Representations</span><span class="count">8 papers</span></a>
+<a class="topic" href="#robotics"><span class="name">Robotics, World Models and Embodied Learning</span><span class="count">13 papers</span></a>
+<a class="topic" href="#theory"><span class="name">Machine Learning Theory and Efficient Networks</span><span class="count">4 papers</span></a>
+<a class="topic" href="#inverse"><span class="name">Inverse Problems and Scientific Discovery</span><span class="count">4 papers</span></a>
+<a class="topic" href="#sciml"><span class="name">Scientific Machine Learning and the Common Task Framework</span><span class="count">4 papers</span></a>
+<a class="topic" href="#llm"><span class="name">Language Models: Sampling, Agents and Oversight</span><span class="count">7 papers</span></a>
+<a class="topic" href="#buildings"><span class="name">AI for Buildings and Sustainability</span><span class="count">7 papers</span></a>
+<a class="topic" href="#perspectives"><span class="name">Perspectives and Community Challenges</span><span class="count">3 papers</span></a>
+<a class="topic" href="#compbio"><span class="name">Computational Biology and Formal Methods</span><span class="count">2 papers</span></a>
 </div>
 <section id="ssl"><h2>Self-Supervised Learning, Augmentation and Representations</h2><p class="desc">Learning useful representations with little or no labeled data: joint-embedding predictive architectures, generative and evolved augmentation, auxiliary tasks, contrastive learning, and probing what models actually represent.</p>
 <article><div class="fig"><img src="images/grounded.jpg" loading="lazy" alt="Figure from Grounded Imagination Leads to Adaptation"></div><div class="txt"><h3><a href="https://doi.org/10.1162/isal.a.1050" target="_blank" rel="noopener">Grounded Imagination Leads to Adaptation</a> <a class="doi" href="https://doi.org/10.1162/isal.a.1050" title="DOI: 10.1162/isal.a.1050" target="_blank" rel="noopener">DOI</a> <a class="doi" href="https://github.com/Jgoldfeder/artificial_imagination" title="Code" target="_blank" rel="noopener">Code</a> <a class="doi" href="https://scholar.google.com/scholar?hl=en&amp;q=%22Grounded+Imagination+Leads+to+Adaptation%22" title="Find on Google Scholar" target="_blank" rel="noopener">Scholar</a></h3><div class="meta">ALIFE 2026 (Conference on Artificial Life)</div><div class="authors"><b>Judah Goldfeder</b>, Shreyes Kaliyur, Vaibhav Sourirajan, Patrick Minwan Puma, Philippe Martin Wyder, Yuhang Hu, Jiong Lin, Hod Lipson</div><p class="sum">Argues that adaptive imagination needs a generative world model plus a selection process that keeps imagined scenarios grounded, and tests this in few-shot vision with EvoAug, which pairs generative augmentation with evolutionary search. Without selection, generative augmentation hurts performance; with it, the system outperforms classical augmentation across six fine-grained datasets, with the largest gains where data is scarcest.</p><div class="cite"><span class="cite-text">Judah Goldfeder, Shreyes Kaliyur, Vaibhav Sourirajan, Patrick Minwan Puma, Philippe Martin Wyder, Yuhang Hu, Jiong Lin, &amp; Hod Lipson (2026). Grounded Imagination Leads to Adaptation. ALIFE 2026 (Conference on Artificial Life). https://doi.org/10.1162/isal.a.1050</span><button type="button" class="copy" title="Copy citation">Copy</button><button type="button" class="copy bibtex" title="Copy BibTeX" data-bib="@inproceedings{goldfeder2026grounded,
