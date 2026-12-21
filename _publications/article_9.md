@@ -1,8 +1,9 @@
 ---
-title: "Reasons_and_Reason"
+title: "Reasons and Reason"
 permalink: /publication/Reasons_and_Reason
 excerpt: 'An analysis of taamei hamitzvot'
 paperurl: 'http://judahgoldfeder.com/files/Reasons_and_Reason.pdf'
+npages: 6
 ---
 An analysis of taamei hamitzvot.
 

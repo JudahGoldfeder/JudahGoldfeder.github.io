@@ -1,8 +1,9 @@
 ---
-title: "Shavuos_and_Matan_Torah"
+title: "Shavuos and Matan Torah"
 permalink: /publication/Shavuos_and_Matan_Torah
 excerpt: 'An analysis of Shavuos'
 paperurl: 'http://judahgoldfeder.com/files/Shavuos_and_Matan_Torah.pdf'
+npages: 3
 ---
 An analysis of Shavuos.
 

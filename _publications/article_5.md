@@ -3,6 +3,7 @@ title: "Mishpatim"
 permalink: /publication/mishpatim
 excerpt: 'An analysis of chronology in Mishpatim'
 paperurl: 'http://judahgoldfeder.com/files/mishpatim.pdf'
+npages: 2
 ---
 An analysis of chronology in Mishpatim.
 

@@ -1,8 +1,9 @@
 ---
-title: "Eshet_Yifat_Toar"
+title: "Eshet Yifat Toar"
 permalink: /publication/Eshet_Yifat_Toar
 excerpt: 'The balance between human weakness and Ideals'
 paperurl: 'http://judahgoldfeder.com/files/Eshet_Yifat_Toar.pdf'
+npages: 2
 ---
 The balance between human weakness and Ideals
 

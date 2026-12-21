@@ -3,6 +3,7 @@ title: "Tzaraas"
 permalink: /publication/tzaraas
 excerpt: 'An analysis of tzaraas in its various forms'
 paperurl: 'http://judahgoldfeder.com/files/tzaraas.pdf'
+npages: 2
 ---
 An analysis of tzaraas in its various forms.
 

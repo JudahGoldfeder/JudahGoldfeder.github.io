@@ -1,8 +1,9 @@
 ---
-title: "Elisha_between_two_poles"
+title: "Elisha Between Two Poles"
 permalink: /publication/Elisha_between_two_poles
 excerpt: 'Musings on Elisha Ben Abuya'
 paperurl: 'http://judahgoldfeder.com/files/Elisha_between_two_poles.pdf'
+npages: 5
 ---
 Musings on Elisha Ben Abuya.
 
