@@ -42,3 +42,6 @@
 
 /* Torah article pages: embedded PDF fills the content column */
 .page__content object[type="application/pdf"] { display:block; width:100%; max-width:100%; height:85vh; margin:1em 0; border:1px solid #f2f3f3; border-radius:4px; }
+/* FitVids wraps the PDF in a square box; let the viewer set its own height instead */
+.page__content .fluid-width-video-wrapper:has(> object[type="application/pdf"]) { padding-top:0 !important; }
+.page__content .fluid-width-video-wrapper > object[type="application/pdf"] { position:static !important; height:85vh !important; }
